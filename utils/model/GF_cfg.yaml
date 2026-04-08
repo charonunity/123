@@ -1,0 +1,18 @@
+if_gradient_filter: True
+filter_install_cfgs:
+  - filter_layer: "layer4.1"
+    layer_type: "adapter_block"
+    filter_patch_size: 2
+#  - filter_layer: "layer3"
+#    layer_type: "resnet_layer"
+#    filter_patch_size: 2
+#  - filter_layer: "layer2"
+#    layer_type: "resnet_layer"
+#    filter_patch_size: 2
+#  - filter_layer: "layer1"
+#    layer_type: "resnet_layer"
+#    filter_patch_size: 2
+#  - filter_layer: "conv1"
+#    layer_type: "conv_layer"
+#    filter_patch_size: 2
+
